@@ -1,0 +1,4 @@
+.streamlit/secrets.toml
+.venv/
+database_backup.sql
+.DS_Store
