@@ -19,7 +19,7 @@ This is our INST427 project at the University of Maryland. It's a Streamlit app 
    pip install -r requirements.txt
    ```
 
-3. Restore `database_backup.sql` into your PostgreSQL instance. Due to GitHub file size limitations, we had to compress this into a .gz file. Make sure to unzip first.
+3. Restore `database_backup.sql` into your PostgreSQL instance using a shell database. Note that it may state that the process failed, but upon refresh of the shell database all necessary tables should appear.
 
 4. Create `.streamlit/secrets.toml` and add your database connection string. This file isn't in the repo, so you'll need to make it yourself.
 
