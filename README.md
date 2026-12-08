@@ -1,6 +1,6 @@
-# INST427 Project
+# INST427 Project - Team 9
 
-This is my INST427 project at UMD. It's a Streamlit app that pulls from the Wide World Importers database in PostgreSQL, using the `sales` and `application` schemas.
+This is our INST427 project at the University of Maryland. It's a Streamlit app that pulls from the Wide World Importers database in PostgreSQL, using the `sales` and `application` schemas.
 
 ## Setup
 
@@ -19,7 +19,7 @@ This is my INST427 project at UMD. It's a Streamlit app that pulls from the Wide
    pip install -r requirements.txt
    ```
 
-3. Restore `database_backup.sql` into your PostgreSQL instance.
+3. Restore `database_backup.sql` into your PostgreSQL instance. Due to GitHub file size limitations, we had to compress this into a .gz file. Make sure to unzip first.
 
 4. Create `.streamlit/secrets.toml` and add your database connection string. This file isn't in the repo, so you'll need to make it yourself.
 
