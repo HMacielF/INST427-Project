@@ -1,5 +1,7 @@
 # INST427 Project - Team 9
 
+Contributors: Hugo Maciel Fraga, Jack Blessing, Crislen Flores, Aiden Counterman, Sumiya Rahaman
+
 This is our INST427 project at the University of Maryland. It's a Streamlit app that pulls from the Wide World Importers database in PostgreSQL, using the `sales` and `application` schemas.
 
 ## Setup
